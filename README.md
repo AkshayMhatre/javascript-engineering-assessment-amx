@@ -11,9 +11,9 @@ npm start
 
 Open http://localhost:3000 to access/visit both the application routes. MSW provides mock data without requiring a live people API.
 
-## Task 1 — Repository configuration
+## Task 1 - Repository Configuration
 
-| The configuration | Reason |
+| The Configuration | Reason |
 | --- | --- |
 | Jest, ts-jest and jsdom | Automated tests for the caching library, SSR and React hooks. |
 | TypeScript compiler | Type-checking independently of esbuild, which transpiles TypeScript without full type validation. |
@@ -26,7 +26,7 @@ Open http://localhost:3000 to access/visit both the application routes. MSW prov
 
 ### Available commands
 
-| npm command | purpose |
+| Npm command | Purpose |
 | --- | --- |
 | `npm run dev` | Rebuild and restart on source changes. |
 | `npm run build` | Build the minified server and production client bundles. |
@@ -42,7 +42,7 @@ Open http://localhost:3000 to access/visit both the application routes. MSW prov
 Install development dependencies for the build stage. A runtime deployment can then use `node dist/server.js` with `NODE_ENV=production` set by the hosting environment, without relying on development-only command-line tools.
 
 
-## Task 2 — Caching library
+## Task 2 - Caching library
 
 The implementation preserves the five original public functions in `caching-fetch-library/cachingFetch.ts`.
 
