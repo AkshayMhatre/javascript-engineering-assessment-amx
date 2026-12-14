@@ -1,0 +1,13 @@
+node_modules/
+dist/
+coverage/
+mockServer/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
